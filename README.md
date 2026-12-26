@@ -17,6 +17,7 @@ https://yuta-bea.github.io/tryown-legal/support.html    サポート（App Store
 ## 中身について
 
 - プライバシーポリシーの「取得する情報」は、データベースの表（`engineering/db/migrations`）と `app/src/state/sync.ts` で送っている項目から書いた。項目を足したらここも足す
-- 「写真を AI に送ることについて」は、アプリの同意の画面（`app/src/components/AiConsent.tsx`）と同じ内容。どちらかを変えたら両方直す
+- 「写真を AI に送ることについて」は、利用を始めた時点で同意（利用規約 2）。アプリの同意の画面（`app/src/components/AiConsent.tsx`）は 2026-12-26 から出していない（`ASK_AI_CONSENT = false`）。出すように戻すときは、同意の画面とこの章を同じ内容にそろえる
+- 「体型情報」「名前」は `profiles` の gender・height_cm・weight_kg・name。skin・face の欄も残っているが、肌の色・顔は画面に出していない（選べない）ので書いていない
 - 利用規約の2章（AI で作る写真は実際と違うことがある）と3章（店での撮影・他人が写った写真）は、このアプリに固有の章
 - サブスクリプションの自動更新・解約方法（4章）は Apple が表示を求めている項目
